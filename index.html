@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stylish Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="calculator-container">
+        <div class="calculator-glass">
+            <div class="display" id="display">0</div>
+            <div class="buttons">
+                <button onclick="clickAndRun(clearDisplay)">C</button>
+                <button onclick="clickAndRun(backspace)">⌫</button>
+                <button onclick="clickAndRun(() => append('('))">(</button>
+                <button onclick="clickAndRun(() => append(')'))">)</button>
+
+                <button onclick="clickAndRun(() => appendFunction('sin'))">sin</button>
+                <button onclick="clickAndRun(() => appendFunction('cos'))">cos</button>
+                <button onclick="clickAndRun(() => appendFunction('tan'))">tan</button>
+                <button onclick="clickAndRun(() => append('/'))">÷</button>
+
+                <button onclick="clickAndRun(() => appendFunction('log'))">log</button>
+                <button onclick="clickAndRun(() => appendFunction('ln'))">ln</button>
+                <button onclick="clickAndRun(() => appendFunction('sqrt'))">√</button>
+                <button onclick="clickAndRun(() => append('*'))">×</button>
+
+                <button onclick="clickAndRun(() => append('7'))">7</button>
+                <button onclick="clickAndRun(() => append('8'))">8</button>
+                <button onclick="clickAndRun(() => append('9'))">9</button>
+                <button onclick="clickAndRun(() => append('-'))">−</button>
+
+                <button onclick="clickAndRun(() => append('4'))">4</button>
+                <button onclick="clickAndRun(() => append('5'))">5</button>
+                <button onclick="clickAndRun(() => append('6'))">6</button>
+                <button onclick="clickAndRun(() => append('+'))">+</button>
+
+                <button onclick="clickAndRun(() => append('1'))">1</button>
+                <button onclick="clickAndRun(() => append('2'))">2</button>
+                <button onclick="clickAndRun(() => append('3'))">3</button>
+                <button onclick="clickAndRun(() => append('**'))">xʸ</button>
+
+                <button onclick="clickAndRun(() => append('Math.PI'))">π</button>
+                <button onclick="clickAndRun(() => append('0'))">0</button>
+                <button onclick="clickAndRun(() => append('.'))">.</button>
+                <button class="equal" onclick="clickAndRun(calculate)">=</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
